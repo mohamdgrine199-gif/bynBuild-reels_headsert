@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Reels Headset Remote</string>
+    <string name="accessibility_service_description">Control Instagram Reels using headset volume buttons</string>
+</resources>

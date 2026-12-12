@@ -30,6 +30,8 @@ jobs:
           cp android_template/HeadsetKeyAccessibilityService.kt android/app/src/main/kotlin/com/example/reels_headset_remote/HeadsetKeyAccessibilityService.kt
           mkdir -p android/app/src/main/res/xml
           cp android_template/reels_accessibility_service.xml android/app/src/main/res/xml/reels_accessibility_service.xml
+          mkdir -p android/app/src/main/res/values
+          cp android_template/strings.xml android/app/src/main/res/values/strings.xml
           rm -rf test
       - name: Build release APK
         run: flutter build apk --release
